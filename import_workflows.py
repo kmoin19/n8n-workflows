@@ -36,7 +36,7 @@ class WorkflowImporter:
         self.errors = []
 
     def validate_workflow(self, file_path: Path) -> bool:
-        """Validate workflow JSON before import."""
+        """Validate workflow JSON before the import."""
         try:
             with open(file_path, 'r', encoding='utf-8') as f:
                 data = json.load(f)
